@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="120" fill="#7056cb"/><path d="M100 358V145l156 130 156-130v213" stroke="white" stroke-width="42" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M256 275l-49 91 49 75 49-75z" fill="#d9cbff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+ <defs>
+  <linearGradient id="ink" x1="0" y1="0" x2=".76" y2="1"><stop stop-color="#9165ff"/><stop offset=".54" stop-color="#5734c9"/><stop offset="1" stop-color="#26176f"/></linearGradient>
+  <linearGradient id="leaf" x2=".85" y2=".95"><stop stop-color="#fff"/><stop offset="1" stop-color="#c7baff"/></linearGradient>
+  <linearGradient id="gold" x2=".5" y2="1"><stop stop-color="#fff4ae"/><stop offset="1" stop-color="#ffad48"/></linearGradient>
+ </defs>
+ <rect width="256" height="256" rx="60" fill="url(#ink)"/>
+ <path d="M38 77Q78 73 118 111V205Q85 180 38 181Z" fill="#b09aff"/>
+ <path d="M52 52Q90 58 118 90V188Q90 159 52 154Z" fill="url(#leaf)"/>
+ <path d="M138 180Q166 146 218 145V181Q170 181 138 205Z" fill="url(#leaf)"/>
+ <path fill="url(#gold)" d="M133 165Q140 138 137 100L186 55L219 85L180 135Q160 139 133 165Z"/>
+ <path d="M130 168L165 117" stroke="#42239d" stroke-width="7"/><circle cx="166" cy="115" r="10" fill="#42239d"/>
+</svg>
